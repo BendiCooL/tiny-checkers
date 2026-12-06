@@ -49,7 +49,7 @@ def ev(B):
    t+=v if p>0 else -v
  return t
 class A(Exception):pass
-ND=[0];BG=10000;TT={};HH={}
+ND=[0];BG=20000;TT={};HH={}
 def sr(B,s,d,a,b,pl):
  ND[0]+=1
  if ND[0]>BG:raise A
@@ -79,7 +79,7 @@ def sr(B,s,d,a,b,pl):
  TT[K]=(d,fl,bs,bm)
  return bs
 def think(B,s,ms):
- ND[0]=0;bs=ms[0]
+ ND[0]=0;TT.clear();HH.clear();bs=ms[0]
  try:
   for d in range(1,64):
    bv=-10**9
