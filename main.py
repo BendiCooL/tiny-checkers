@@ -42,12 +42,10 @@ def ev(B):
  t=0
  for i,p in enumerate(B):
   if p:
-   a=abs(p);v=100 if a==1 else 300
+   a=abs(p);v=100 if a==1 else 230
    if a==1:
     r=i>>2;v+=r*6 if p>0 else (7-r)*6
     if (p>0 and r==0) or (p<0 and r==7):v+=10
-    f=2*(i&3)+(r&1)
-    if 2<=f<=5:v+=4
    t+=v if p>0 else -v
  return t
 class A(Exception):pass
